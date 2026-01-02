@@ -35,7 +35,7 @@ public class FlightBoardDao {
             WHERE t.departure_airport = ?
               AND DATE(t.scheduled_departure_local) = ?
             ORDER BY t.scheduled_departure_local
-            """;
+        """;
 
         return executeFlightQuery(sql, airportCode, date, "ТАБЛО ВЫЛЕТОВ", "В аэропорт");
     }
@@ -62,7 +62,7 @@ public class FlightBoardDao {
             WHERE t.arrival_airport = ?
               AND DATE(t.scheduled_arrival_local) = ?
             ORDER BY t.scheduled_arrival_local
-            """;
+        """;
 
         return executeFlightQuery(sql, airportCode, date, "ТАБЛО ПРИЛЁТОВ", "Из аэропорта");
     }
